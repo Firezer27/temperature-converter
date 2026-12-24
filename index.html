@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Temperature Converter</title>
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1 class="temp-heading">TEMPERATURE CONVERTER</h1>
+        <p>Convert between Celsius, Fahrenheit and Kelvin</p>
+      </header>
+      <hr />
+      <section class="temp-wrapper">
+        <p class="enter-para">Enter temperature</p>
+        <form action="">
+          <label for="temperature">TEMPERATURE</label><br />
+          <input
+            type="number"
+            name="temperature"
+            id="temperature"
+            required
+            placeholder="28"
+            class="temp-input"
+          />
+          <p>Convert from</p>
+          <div>
+            <input type="radio" name="temp-type" id="celsius" />
+            <label for="celsius" class="unit-option">Celsius</label>
+            <input type="radio" name="temp-type" id="fahrenheit" />
+            <label for="fahrenheit" class="unit-option">Fahrenheit</label>
+            <input type="radio" name="temp-type" id="kelvin" />
+            <label for="kelvin" class="unit-option">Kelvin</label>
+          </div>
+          <button class="convert-btn">Convert Temperature</button>
+        </form>
+        <section>
+          <p>Conversion results</p>
+          <div>
+            <div class="result-card">
+              <p class="result-unit"></p>
+              <p class="result-deg"></p>
+            </div>
+            <div class="result-card">
+              <p class="result-unit"></p>
+              <p class="result-deg"></p>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
