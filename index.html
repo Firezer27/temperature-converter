@@ -27,14 +27,14 @@
           />
           <p>Convert from</p>
           <div>
-            <input type="radio" name="temp-type" id="celsius" />
+            <input type="radio" name="temp-type" id="celsius" value="C" />
             <label for="celsius" class="unit-option">Celsius</label>
-            <input type="radio" name="temp-type" id="fahrenheit" />
+            <input type="radio" name="temp-type" id="fahrenheit" value="F" />
             <label for="fahrenheit" class="unit-option">Fahrenheit</label>
-            <input type="radio" name="temp-type" id="kelvin" />
+            <input type="radio" name="temp-type" id="kelvin" value="K" />
             <label for="kelvin" class="unit-option">Kelvin</label>
           </div>
-          <button class="convert-btn">Convert Temperature</button>
+          <button id="convert-btn">Convert Temperature</button>
         </form>
         <section>
           <p>Conversion results</p>
@@ -51,5 +51,7 @@
         </section>
       </section>
     </main>
+
+    <script src="script.js"></script>
   </body>
 </html>
